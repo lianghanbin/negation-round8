@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Id": "com.negation.timer",
+        "Name": "毕业计时器",
+        "Version": "0.1",
+        "Description": "毕业第N天 · 作品1 钩子0",
+        "License": "GPL-2.0-or-later",
+        "Authors": [ { "Name": "negation-machine", "Email": "negation@localhost" } ]
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API": "2.0",
+    "X-Plasma-MainScript": "ui/main.qml"
+}
